@@ -2,7 +2,50 @@
   <h2 class="text 2xl font-semibold text-gray-700 mb-4">Novo Lugar</h2>
   <hr />
 
-  <form id="lugarForm">
+  <form id="lugarForm" [formGroup]="camposForm" (ngSubmit)="salvar()">
+    <div class="mb-4">
+      <label for="nome" class="block text-gray-600 font-medium mb-2">Nome do Lugar</label>
+      <input
+        type="text"
+        id="nome"
+        name="nome"
+        formControlName="nome"
+        placeholder="Ex: Praia do Forte, Shopping Iguatemi"
+        class="w-full p-3 border border-gray-300 rounded shadow-sm focus: ring focus: ring-blue-400"
+      />
+    </div>
+
+    <div class="mb-4">
+      <label for="nome" class="block text-gray-600 font-medium mb-2">Categoria</label>
+    </div>
+
+    <div class="mb-4">
+      <label for="localizacao" class="block text-gray-600 font-medium mb-2">Localização</label>
+      <input
+        type="text"
+        id="localizacao"
+        name="localizacao"
+        formControlName="localizacao"
+        placeholder="Ex: Salvador"
+        class="w-full p-3 border border-gray-300 rounded shadow-sm focus: ring focus: ring-blue-400"
+      />
+    </div>
+
+    <div class="mb-4">
+      <label for="urlFoto" class="block text-gray-600 font-medium mb-2">URL da Foto</label>
+      <input
+        type="text"
+        id="urlFoto"
+        name="urlFoto"
+        formControlName="urlFoto"
+        placeholder="Ex: https://examplo.com/foto.jpg"
+        class="w-full p-3 border border-gray-300 rounded shadow-sm focus: ring focus: ring-blue-400"
+      />
+    </div>
+
+    <div class="mb-4">
+      <label for="nome" class="block text-gray-600 font-medium mb-2">Avaliação</label>
+    </div>
 
   </form>
 
