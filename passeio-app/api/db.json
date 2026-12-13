@@ -6,5 +6,6 @@
       "descricao": "Lugares para fazer compras e passear"
     }
   ],
-  "$schema": "./node_modules/json-server/schema.json"
+  "lugares": []
 }
+
