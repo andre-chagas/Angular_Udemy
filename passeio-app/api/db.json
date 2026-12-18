@@ -4,8 +4,56 @@
       "id": "Pi1zwIy7yVM",
       "nome": "Shoppings",
       "descricao": "Lugares para fazer compras e passear"
+    },
+     {
+      "id": "1ed9",
+      "nome": "Praias",
+      "descricao": "Lugares para tomar banho com a familia"
+    },
+    {
+      "id": "31ca",
+      "nome": "Bares",
+      "descricao": "teste"
+    },
+    {
+      "id": "3dd7",
+      "nome": "Parques",
+      "descricao": "teste 2"
     }
   ],
-  "lugares": []
+  "lugares": [
+    {
+      "id": "6f95",
+      "nome": "Bar do zé",
+      "categoria": "Praias",
+      "localizacao": "Rio de Janeiro",
+      "urlFoto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX6BKTqW4FCh278BcBxivD1kwAUfdxDxzqRw&s",
+      "avaliacao": "4"
+    },
+    {
+      "id": "6f95",
+      "nome": "Praia do zé",
+      "categoria": "Praias",
+      "localizacao": "Rio de Janeiro",
+      "urlFoto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX6BKTqW4FCh278BcBxivD1kwAUfdxDxzqRw&s",
+      "avaliacao": "4"
+    },
+    {
+      "id": "04e9",
+      "nome": "Praia do Espelho",
+      "categoria": "Praias",
+      "localizacao": "Bahia",
+      "urlFoto": "https://www.melhoresdestinos.com.br/wp-content/uploads/2019/01/melhores-praias-do-brasil-praia-do-espelho-820x547.jpg",
+      "avaliacao": "5"
+    },
+    {
+      "id": "04e9",
+      "nome": "Praia do Forte",
+      "categoria": "Praias",
+      "localizacao": "Bahia",
+      "urlFoto": "https://www.melhoresdestinos.com.br/wp-content/uploads/2019/01/melhores-praias-do-brasil-praia-do-forte-820x547.jpg",
+      "avaliacao": "5"
+    }
+  ]
 }
 
